@@ -1,0 +1,408 @@
+*{
+    padding: 0px;
+    margin: 0px;
+
+    border: none;
+    box-sizing: border-box;
+    outline: none;
+
+    text-decoration: none;
+    list-style: none;
+
+    position: relative;
+}
+
+body{
+    max-width: 100svw;
+
+    height: 100svh;
+    max-height: 100svh;
+
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+
+}
+
+:root{
+    --blue:#007bff;
+    --light-blue:#d1e3ff;
+    --orange:#ff8a1d;
+}
+ 
+header{
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--light-blue) ;
+}
+
+h1{
+    color: var(--blue);
+    font-size: 1.5rem;
+}
+
+.nav-list{
+    font-size: 24px;
+    color: var(--blue);
+    display: none;
+}
+
+header nav ul{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+nav ul li a{
+    color: black;
+}
+
+nav ul li a:hover{
+    color: var(--blue);
+}
+
+.h{
+    color: var(--blue);
+}
+
+.parent{
+    background-color: var(--light-blue);
+    display: flex;
+    justify-content: center;
+}
+
+.info{
+    width: 40%;
+    margin-top: 260px;
+}
+
+.info h2{
+    color: var(--blue);
+    font-size: 2.1rem;
+    width: 40%;
+    margin-bottom: 20px;
+}
+
+.info p{
+    margin-bottom: 20px;
+    font-size: 1rem;
+    color: #4f4f4f;
+}
+
+.info button{
+    background-color:var(--orange) ;
+    border: 1px solid var(--orange);
+    color: white;
+    font-weight: bold;
+    padding: 12px 40px; 
+}
+.info button:hover{
+    background-color: transparent;
+    color: var(--orange);
+}
+
+.parent img{
+    height: 90%;
+    padding: 10px;
+}
+
+.offers{
+    min-height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 20px;
+    top: -20%;
+}
+
+.offer{
+    height: 200px;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    box-shadow: 0px 0px 7px gray;
+    text-align: center;
+    padding-top: 70px;
+}
+#home{
+    background-color: var(--orange);
+    color: white;
+}
+
+.offer:hover{
+    background-color: var(--orange);
+    color: white;
+    transition: 1s;
+}
+
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+    width: 80%;
+    margin: 0 auto 10px;
+    top:-150px;
+}
+
+.about img{
+    width: 50%;
+}
+
+.about div h2{
+    margin-bottom: 20px;
+    font-size: 1.9rem;
+}
+
+.about div p{
+    margin-bottom: 20px;
+    color: #4f4f4f;
+}
+
+.about div button{
+    background-color: var(--blue);
+    border: 1px solid var(--blue);
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 3px;
+}
+
+.more-about{
+    background-color: var(--light-blue);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    height: 100svh;
+}
+
+.more-about img{
+    width: 47%;
+    height: 85%;
+}
+
+.more-about h2{
+    width: auto;
+    font-size: 2rem;
+}
+
+.more-about .info{
+    padding-bottom:230px;
+}
+
+.services{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 40px 10px;
+    min-height: 70svh;
+}
+
+.services h2{
+    text-align: center;
+    margin: 10px;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.card{
+    height: 200px;
+    max-width: 22%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    box-shadow: 0px 0px 7px gray;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.card:hover{
+    background-color: var(--orange);
+    color: white;
+    transition: 1s;
+}
+
+.card i{
+    font-size: 40px;
+}
+
+.services button{
+    background-color:var(--blue) ;
+    border: 1px solid var(--blue);
+    color: white;
+    font-weight: bold;
+    padding: 12px 40px; 
+}
+
+.services button:hover{
+    background-color: transparent;
+    color: var(--blue);
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-height: 80svh;
+    padding: 10px 10px 40px 10px;
+}
+
+.contact h2{
+    padding-left: 30px;
+}
+
+.contact-info{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.contact-info form{
+    width: 40%;
+}
+
+.contact-info form input{
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 15px;
+    display: block;
+    box-shadow: 0px 0px 7px gray;
+}
+
+.massage{
+    height: 100px;
+}
+
+.contact-info form button{
+    width: 100px;
+    background-color: var(--blue);
+    border: 1px solid var(--blue);
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+}
+
+.contact-info form button:hover{
+    background-color: transparent;
+    color: var(--blue);
+}
+
+iframe{
+    width: 50%;
+    height: 400px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+footer{
+    background-color: #0a0f43;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+@media(max-width:768px){
+   nav{
+    display: none;
+   }
+  .nav-list{
+    display: block;
+  }
+
+  .parent{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .info{
+    margin: 10px 25px 40px 35px;
+    width: 70%;
+  }
+
+  .parent img{
+        height: 30%;
+        width: 90%;
+    
+  }
+
+  .offers{
+    flex-direction: column;
+    top: 10px;
+  }
+
+  .offer{
+    width: 80%;
+  }
+
+  .about{
+    flex-direction: column;
+    width: 100%;
+    top: 10px;
+  }
+  .about div{
+    width: 80%;
+  }
+
+  .about img{
+    width: 80%;
+  }
+
+  .more-about{
+    height: 90svh;
+    padding-top: 230px;
+  }
+
+  .more-about img{
+    display: none;
+  }
+
+  .cards{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .card{
+    max-width: 50%;
+  }
+  .contact-info{
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .contact-info form , iframe{
+    width: 90%;
+  }
+
+}
+
+@media(max-width:520px){
+    .cards{
+        gap: 20px;
+        padding: 0 15px;
+    }
+
+    .card{
+        width: 100%;      
+        max-width: 350px; 
+        padding: 20px;
+        text-align: center;
+    }
+}
